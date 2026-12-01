@@ -1,0 +1,28 @@
+// Objetivo: mostrar a agenda semanal de aulas ministradas pelo professor Isaac.
+var professor: texto = "Isaac";
+var dias: numero = 5;
+var dia: numero = 1;
+
+mostre("Agenda semanal do professor", professor);
+
+enquanto (dia <= dias) {
+    se (dia == 1) {
+        mostre("Segunda-feira: ministrar aula de Compiladores");
+    }
+    se (dia == 2) {
+        mostre("Terca-feira: ministrar aula de POO");
+    }
+    se (dia == 3) {
+        mostre("Quarta-feira: ministrar aula de Estrutura de Dados");
+    }
+    se (dia == 4) {
+        mostre("Quinta-feira: ministrar aulas de Compiladores e POO");
+    }
+    se (dia == 5) {
+        mostre("Sexta-feira: ministrar aula de Estrutura de Dados");
+    }
+
+    dia = dia + 1;
+}
+
+mostre("Fim da agenda semanal do professor", professor);

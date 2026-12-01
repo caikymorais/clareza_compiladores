@@ -1,0 +1,2 @@
+var valor: numero = 10
+mostre(valor);

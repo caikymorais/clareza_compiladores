@@ -1,0 +1,21 @@
+programa    = { comando } ;
+comando     = declaracao | atribuicao | impressao | condicional | repeticao ;
+declaracao  = "var", ID, ":", tipo, "=", expressao, ";" ;
+tipo        = "numero" | "texto" | "logico" ;
+atribuicao  = ID, "=", expressao, ";" ;
+impressao   = "mostre", "(", expressao, { ",", expressao }, ")", ";" ;
+condicional = "se", "(", expressao, ")", bloco, [ "senao", bloco ] ;
+repeticao   = "enquanto", "(", expressao, ")", bloco ;
+bloco       = "{", { comando }, "}" ;
+expressao   = disjuncao ;
+disjuncao   = conjuncao, { "ou", conjuncao } ;
+conjuncao   = igualdade, { "e", igualdade } ;
+igualdade   = relacao, { ("==" | "!="), relacao } ;
+relacao     = soma, { ("<" | "<=" | ">" | ">="), soma } ;
+soma        = produto, { ("+" | "-"), produto } ;
+produto     = unario, { ("*" | "/" | "%"), unario } ;
+unario      = ("-" | "nao"), unario | primario ;
+primario    = NUMBER | STRING | "verdadeiro" | "falso" | ID | "(", expressao, ")" ;
+
+(* ID, NUMBER e STRING são categorias definidas em lexer.py.
+   As restrições de tipos são verificadas pelo analisador semântico. *)

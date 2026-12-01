@@ -1,0 +1,6 @@
+var valor: numero = 10;
+se (verdadeiro) {
+    var valor: texto = "variavel local";
+    mostre(valor);
+}
+mostre(valor);
