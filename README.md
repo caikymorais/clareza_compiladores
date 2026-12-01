@@ -14,24 +14,12 @@ Requisito: Python 3.10 ou superior. Sem bibliotecas externas.
 Abra o terminal na pasta que contém `compilar.py`:
 
 ```sh
-python compilar.py exemplos/estudos.cla -o build/estudos.py
-python build/estudos.py
+python compilar.py exemplos/aulas.cla -o build/aulas.py
+python build/aulas.py
 ```
 
 No Windows, se `python` não estiver disponível, tente `py`.
 
-Saída esperada:
-
-```text
-Planejamento de estudos
-Total de horas: 10
-Meta atingida!
-Dia 1 - horas: 2
-Dia 2 - horas: 2
-Dia 3 - horas: 2
-Dia 4 - horas: 2
-Dia 5 - horas: 2
-```
 
 Para visualizar as estruturas internas:
 
@@ -126,27 +114,3 @@ python compilar.py exemplos/erro_sintatico.cla
 python compilar.py exemplos/erro_semantico.cla
 ```
 
-## Limites do projeto
-
-Não há funções, vetores, entrada pelo teclado, otimizações ou recuperação de
-múltiplos erros. Divisão por zero e laços infinitos são problemas de execução,
-não detectados estaticamente. A representação numérica segue inteiros e floats
-do Python e, portanto, decimais podem ter arredondamento binário. O compilador
-foi pensado para programas didáticos pequenos, sem proteção contra entradas
-extremamente grandes ou profundamente aninhadas.
-
-## Referência e autoria
-
-O enunciado indica a [lista de ideias do curso de compiladores de Daniel
-Lucrédio](https://github.com/dlucredio/cursocompiladores/tree/master/projetos).
-Ela foi consultada como contexto; nenhum código dos projetos foi copiado.
-Esta implementação foi preparada com assistência de IA para esta atividade.
-Antes da entrega, estude, adapte e teste o código e observe as regras da
-instituição para declarar essa assistência. Não atribua a si um processo de
-desenvolvimento que não realizou.
-
-## Entrega
-
-Consulte `docs/ROTEIRO_VIDEO.md` para uma demonstração de aproximadamente
-6–8 minutos e `docs/ENTREGA.md` para publicar o repositório e conferir a entrega.
-O vídeo gravado e a URL real do GitHub ainda precisam ser providenciados.
